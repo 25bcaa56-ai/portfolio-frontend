@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <style>/* Google Font */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+    /* Reset */
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    /* Body */
+    body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+    }
+
+    /* Section */
+    #work {
+    padding: 80px 10%;
+    }
+
+    /* Heading */
+    #work h2 {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    }
+
+    /* Subtitle */
+    #work p {
+    text-align: center;
+    color: #cbd5e1;
+    margin-bottom: 50px;
+    font-size: 14px;
+    }
+
+    /* Grid Layout */
+    .projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    }
+
+    /* Project Card */
+    .project {
+    background: rgba(30, 41, 59, 0.9);
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+
+    /* Animation fix */
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.6s ease forwards;
+    }
+
+    /* Stagger animation */
+    .project:nth-child(1) { animation-delay: 0.1s; }
+    .project:nth-child(2) { animation-delay: 0.2s; }
+    .project:nth-child(3) { animation-delay: 0.3s; }
+
+    /* Hover */
+    .project:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Image */
+    .project img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: 0.4s;
+    }
+
+    .project:hover img {
+    transform: scale(1.05);
+    }
+
+    /* Overlay */
+    .project::after {
+    content: "View Project";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0;
+    transition: 0.3s;
+    }
+
+    .project:hover::after {
+    opacity: 1;
+    }
+
+    /* Content */
+    .project-content {
+    padding: 20px;
+    }
+
+    .project-content h3 {
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: 500;
+    }
+
+    /* Description */
+    .project-content p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #cbd5e1;
+    line-height: 1.5;
+    }
+
+    /* Tech Stack */
+    .tech {
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #5c7cfa;
+    }
+
+    /* Buttons */
+    .buttons {
+    display: flex;
+    gap: 10px;
+    }
+
+    /* Button Base */
+    .buttons a {
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    }
+
+    /* Live Button */
+    .live {
+    background: #5c7cfa;
+    color: white;
+    }
+
+    .live:hover {
+    background: #4c6ef5;
+    }
+
+    /* GitHub Button */
+    .github {
+    border: 1px solid #5c7cfa;
+    color: #5c7cfa;
+    }
+
+    .github:hover {
+    background: #5c7cfa;
+    color: white;
+    }
+
+    /* Animation */
+    @keyframes fadeUp {
+    to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+    #work {
+    padding: 50px 5%;
+    }
+
+    #work h2 {
+    font-size: 28px;
+    }
+
+    .project img {
+    height: 160px;
+    }
+    }
+    </style>
+    
+</head>
+<nav style="padding:20px;">
+    <a href="index.html" style="color:#5c7cfa; text-decoration:none;">← Back to Home</a>
+</nav>
+
+<body>
+
+    <section id="work">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project">
+                <img src="img002.png" alt="Project Image">
+                <div class="project-content">
+                    <h3>Portfolio Website</h3>
+                    <p>Personal responsive portfolio built using HTML, CSS and modern UI design principles.</p>
+                    <div class="tech">HTML • CSS • Responsive Design</div>
+                    <div class="buttons">
+                        <a href="https://your-live-site.com" target="_blank" class="live">Live</a>
+                        <a href="https://github.com/your-repo" target="_blank" class="github">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project">
+                <img src="https://via.placeholder.com/400x200" alt="Project Image">
+                <div class="project-content">
+                    <h3>Contact Form Backend</h3>
+                    <p>Full-stack contact form with Node.js backend and form validation.</p>
+                    <div class="tech">HTML • CSS • Node.js • Express</div>
+                    <div class="buttons">
+                        <a href="https://your-live-site.com" target="_blank" class="live">Live</a>
+                        <a href="https://github.com/your-repo" target="_blank" class="github">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project">
+                <img src="https://via.placeholder.com/400x200" alt="Project Image">
+                <div class="project-content">
+                    <h3>College Project</h3>
+                    <p>Dynamic web application created for academic submission with database integration.</p>
+                    <div class="tech">HTML • CSS • JavaScript • MongoDB</div>
+                    <div class="buttons">
+                        <a href="https://your-live-site.com" target="_blank" class="live">Live</a>
+                        <a href="https://github.com/your-repo" target="_blank" class="github">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+
+</html>
